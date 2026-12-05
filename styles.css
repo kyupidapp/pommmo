@@ -494,6 +494,70 @@ a:hover {
 
 .footer-links-list a:hover {
   color: var(--accent-purple);
+  text-decoration: none;
+}
+
+/* 404 Page */
+.page-404 {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.not-found-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px;
+  gap: 16px;
+}
+
+.not-found-img {
+  display: block;
+  width: min(40vw, calc(40vh * 198 / 262));
+  width: min(40vw, calc(40dvh * 198 / 262));
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.not-found-title {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 0;
+  color: var(--text-primary);
+}
+
+.not-found-sub {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin: 0;
+  max-width: 420px;
+}
+
+.not-found-home-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--accent-purple);
+  transition: color 0.15s ease;
+}
+
+.not-found-home-link:hover {
+  color: var(--accent-tomato);
+  text-decoration: none;
+}
+
+.not-found-main .store-badges {
+  justify-content: center;
+  margin-top: 12px;
 }
 
 /* Responsive Breakpoints */

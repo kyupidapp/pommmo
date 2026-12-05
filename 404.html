@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>
+    (function () {
+      var base = document.createElement("base");
+      base.href = (location.hostname === "localhost" || location.hostname === "127.0.0.1") ? "/" : "/pommmo/";
+      document.head.appendChild(base);
+    })();
+  </script>
+  <title>Page Not Found — pommmo</title>
+  <meta name="description" content="The page you're looking for could not be found." />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-404">
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="./" class="header-lockup" aria-label="pommmo Home">
+        <div class="brand-row">
+          <img src="assets/pommmo-timer.png" alt="" class="brand-logo-img" aria-hidden="true" />
+          <span class="brand-wordmark">pommmo</span>
+        </div>
+        <p class="brand-tagline">Why Wait?</p>
+      </a>
+    </div>
+  </header>
+
+  <main class="not-found-main">
+    <img src="assets/404-detective.png" alt="Detective searching with a magnifying glass" class="not-found-img" />
+    <h1 class="not-found-title">Page not found</h1>
+    <p class="not-found-sub">We looked everywhere, but couldn't find what you were looking for.</p>
+    <a href="./" class="not-found-home-link">&larr; Back to home</a>
+    <div class="store-badges">
+      <a href="https://apps.apple.com/in/app/pommmo-pomodoro-focus-timer/id6745899978" target="_blank" rel="noopener noreferrer" class="store-badge-link" aria-label="Download on the App Store">
+        <img src="assets/badge-appstore.png" alt="Download on the App Store" class="store-badge-img" />
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.kyupid.pommmo" target="_blank" rel="noopener noreferrer" class="store-badge-link" aria-label="Get it on Google Play">
+        <img src="assets/badge-googleplay.png" alt="Get it on Google Play" class="store-badge-img" />
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <hr class="footer-divider" />
+      <div class="footer-grid">
+        <div>
+          <p class="footer-copyright">&copy;2026 Pommmo</p>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Support</h3>
+          <ul class="footer-links-list">
+            <li><a href="privacy/index.html">Privacy</a></li>
+            <li><a href="terms/index.html">Terms and conditions</a></li>
+            <li><a href="mailto:hello@kyupid.com">Contact us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">More</h3>
+          <ul class="footer-links-list">
+            <li><a href="what-is-pomodoro/index.html">What is pomodoro?</a></li>
+            <li><a href="how-we-used-pomodoro/index.html">How we used pomodoro</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
