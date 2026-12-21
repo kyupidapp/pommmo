@@ -6,6 +6,9 @@ Folder structure:
 - styles.css          -> Shared responsive stylesheet (uniform store badges, enlarged Kyupid Lottie, centered legal layout)
 - privacy/index.html  -> Privacy Policy page (/privacy/)
 - terms/index.html    -> Terms and Conditions page (/terms/)
+- privacy-policy/index.html   -> Identical copy of privacy/index.html (/privacy-policy), used in app store listings
+- terms-conditions/index.html -> Identical copy of terms/index.html (/terms-conditions), used in app store listings
+  NOTE: when editing the legal text, update both copies of each page.
 - assets/             -> Drop your exported image assets here:
     * pommmo-timer.png
     * badge-appstore.png
