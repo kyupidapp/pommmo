@@ -201,6 +201,23 @@ a:hover {
   color: var(--accent-tomato);
 }
 
+.doc-summary {
+  margin: 0 0 28px;
+  padding: 18px 22px;
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--accent-purple);
+  border-radius: 12px;
+}
+
+.doc-content .doc-summary h3 {
+  margin: 0 0 6px;
+}
+
+.doc-content .doc-summary p {
+  margin: 0;
+}
+
 .site-footer {
   position: relative;
   padding: 28px 0 clamp(64px, 9vw, 96px);
@@ -285,16 +302,47 @@ a:hover {
     <div class="container">
       <div class="doc-card doc-content">
         <h1 class="doc-title">Privacy Policy</h1>
-        <p class="doc-updated">Last updated March 1, 2026</p>
+        <p class="doc-updated">Last updated December 21, 2026</p>
 
         <p>
             This privacy notice for Pommmo ("we," "us," or "our"), describes how and why we might collect, store, use, and/or share ("process") your information when you use our services ("Services") including our mobile application available on iOS and Android, as well as this website.
           </p>
+          <p>
+            Pommmo has no accounts: you do not register or sign in.
+          </p>
+
+          <div class="doc-summary">
+            <h3>In short</h3>
+            <p>Your focus history, tags and settings stay on your device. Crash reports are on by default and you can turn them off in Settings &gt; Privacy. Usage data is off unless you say yes. Purchases are paid through Apple or Google and verified by RevenueCat. Backup is optional and uses your own iCloud or Google Drive. There are no ads, we do not sell your information, and we do not track you across other companies' apps or websites.</p>
+          </div>
 
           <h2>1. WHAT INFORMATION DO WE COLLECT?</h2>
           <h3>Personal information you disclose to us</h3>
           <p>
-            We collect personal information that you voluntarily provide to us when you register on the Services, including your name and email address. We do not collect any other personal information.
+            Pommmo has no accounts, so the app does not ask for your name or email address. We receive information that directly identifies you only if you contact us (for example your email address and message when you write to <a href="mailto:hello@kyupid.com">hello@kyupid.com</a>). If you enter a first name in the app for the greeting, it stays on your device (and in your own cloud backup if you turn on Sync); we do not receive it.
+          </p>
+
+          <h3>Information stored on your device</h3>
+          <p>
+            Your focus sessions (tag, duration, start and end time), tags and their timer settings, statistics, preferences (theme, avatar, language, sounds, notifications) and whether you own the Legends Avatar Pack are stored on your device. Timer alerts are local notifications created on your device; we do not use a push-notification service. We do not receive this information unless you turn on Sync (section 5).
+          </p>
+
+          <h3>Information collected automatically through the app</h3>
+          <p>
+            Service providers acting on our behalf collect the following (see sections 2A, 3 and 6):
+          </p>
+          <ul>
+            <li>Purchase information: when the app starts, and when you view, buy or restore the avatar pack, the app contacts RevenueCat.</li>
+            <li>Crash reports (on by default; you can turn them off): technical details when the app crashes.</li>
+            <li>Usage data (off unless you turn it on): which features you use and how.</li>
+          </ul>
+          <p>
+            None of this includes your name, email address, tags or notes, and we do not use advertising identifiers.
+          </p>
+
+          <h3>Information collected on our website</h3>
+          <p>
+            Our website does not use cookies or analytics. Like any website, it loads fonts and an animation from third-party content networks, which can see your IP address when a page loads.
           </p>
 
           <h3>Sensitive Information</h3>
@@ -302,52 +350,96 @@ a:hover {
             We do not process sensitive information.
           </p>
 
-          <h3>Information automatically collected</h3>
-          <p>
-            We automatically collect certain information when you visit, use, or navigate the Services. This information does not reveal your specific identity (like your name or contact information) but may include device and usage information, such as your IP address, browser and device characteristics, operating system, language preferences, referring URLs, device name, country, location, information about how and when you use our Services, and other technical information. This information is primarily needed to maintain the security and operation of our Services, and for our internal analytics and reporting purposes.
-          </p>
-
           <h2>2. HOW DO WE PROCESS YOUR INFORMATION?</h2>
           <p>
-            We process your information to provide, improve, and administer our Services, communicate with you, for security and fraud prevention, and to comply with law. We may also process your information for other purposes with your consent. We do not use your information for marketing purposes.
+            We process information to provide the app and your purchases, keep Pommmo working and secure, understand and improve how it is used (only if you opt in), respond to you, prevent fraud and comply with law. We do not use your information for marketing or advertising and we do not make decisions about you by automated means.
+          </p>
+          <p>
+            If you are in the EEA, UK or Switzerland, our legal bases are:
+          </p>
+          <ul>
+            <li>Contract: delivering and restoring what you bought (section 6).</li>
+            <li>Legitimate interests: crash reports (keeping the app stable and secure; you can opt out at any time in Settings &gt; Privacy), fraud prevention and answering your messages.</li>
+            <li>Consent: usage data (section 2A) and Sync (section 5), which you can withdraw at any time.</li>
+            <li>Legal obligation: tax, accounting and other legal requirements.</li>
+          </ul>
+
+          <h2>2A. YOUR CHOICES: CRASH REPORTS AND USAGE DATA</h2>
+          <p>
+            Pommmo has two separate switches in Settings &gt; Privacy. You can change either at any time and it takes effect immediately. Neither is required to use Pommmo, and nothing in the app, including purchases, depends on them.
+          </p>
+
+          <h3>Share crash reports (on by default)</h3>
+          <p>
+            <strong>What:</strong> if the app crashes or hits a serious error, it sends a report to Google Firebase Crashlytics: a technical stack trace and the state of the app at that moment, your device model, operating system and app version, the time, random installation identifiers created by Firebase, and when the app is opened so crashes can be counted. Reports do not include your name, email address, tags or notes, and we do not link them to you. If usage data is also on, a report can include a short trail of recent in-app events, such as the last screen opened.
+          </p>
+          <p>
+            <strong>Why:</strong> to find and fix bugs and keep Pommmo stable (our legitimate interest).
+          </p>
+          <p>
+            <strong>If you turn it off:</strong> no further reports are sent and reports waiting on your device are discarded. Reports already received are deleted automatically after about 90 days.
+          </p>
+
+          <h3>Share usage data (off until you choose; we ask once when you first open the app)</h3>
+          <p>
+            <strong>What:</strong> Google Analytics for Firebase records which screens you open; when a timer starts or ends and for how long (focus or break, planned and actual minutes); cycles completed; which avatar you choose; whether you tap the review prompt or an external link. It also receives standard technical data: first open, sessions, device model, operating system, app version, language, approximate location (such as country or city) derived from your IP address, which Analytics does not store, and a random app-instance identifier. If you buy the avatar pack, Analytics may also record the purchase event (product and price). It never includes your name, email address, tags, notes or an advertising identifier.
+          </p>
+          <p>
+            <strong>Why:</strong> to learn which features are used and what to improve (your consent).
+          </p>
+          <p>
+            <strong>If you turn it off:</strong> collection stops and the app resets its analytics identifier so later activity cannot be linked to earlier data. Data already collected is deleted automatically after 2 months. You can withdraw consent at any time; this does not affect processing before withdrawal.
+          </p>
+
+          <p>
+            We never use either for advertising, marketing or profiling, and we never sell it. If an app store tells us you are under 18, both are switched off and hidden (section 9).
           </p>
 
           <h2>3. WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?</h2>
           <p>
-            We may engage third-party service providers to perform services on our behalf, including analytics, cloud hosting, push notifications, crash reporting, and payment processing. These providers only process your information as necessary to provide their services and are not permitted to use your personal information for any other purpose. Pommmo remains responsible for the protection of your information.
+            We do not sell your personal information and we do not share it for advertising. We use a small number of service providers that process information on our behalf, only for the purposes below and under data processing terms:
+          </p>
+          <ul>
+            <li>Google (Firebase Crashlytics): crash reports (section 2A). On by default; you can turn it off.</li>
+            <li>Google (Google Analytics for Firebase): usage data (section 2A). Off until you opt in.</li>
+            <li>RevenueCat, Inc.: verifying, unlocking and restoring in-app purchases (section 6). Contacted whenever the app starts.</li>
+          </ul>
+          <p>
+            These providers only process your information as necessary to provide their services, are not permitted to use your personal information for any other purpose, and must protect it to the same standard as this notice. Pommmo remains responsible for the protection of your information.
           </p>
           <p>
-            We do not share your personal information with other third parties for marketing or other purposes not described above.
+            Apple (App Store, iCloud) and Google (Google Play, Google Drive) process information as independent controllers under their own privacy policies when you download the app, buy something or use Sync (<a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">https://www.apple.com/legal/privacy/</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>). We may also disclose information where the law requires it or to protect rights and safety. We do not share your personal information with other third parties for marketing or other purposes not described here.
           </p>
 
           <h2>4. DO WE USE COOKIES?</h2>
           <p>
-            We use Google Analytics on our website as detailed below.
-          </p>
-          <h3>COOKIES</h3>
-          <p>
-            Pommmo uses Google Analytics to collect information about how visitors use the Pommmo website. We use the information to compile reports and to help us improve the website. The Cookies collect information in an aggregated form, including the number of visitors to the website, where visitors have come to the website from and the pages they visited. We do not collect any personal information in these Cookies. For more data on how Google Analytics processes this data, visit <a href="https://www.google.com/analytics" target="_blank" rel="noopener noreferrer">www.google.com/analytics</a>.
+            The app does not use cookies. Our website does not use cookies or analytics.
           </p>
 
-          <h2>5. HOW DO WE HANDLE YOUR SOCIAL LOGINS?</h2>
+          <h2>5. OPTIONAL BACKUP AND SYNC (ICLOUD AND GOOGLE DRIVE)</h2>
           <p>
-            Our Services offer you the ability to register and log in using your Google account or Apple account. Where you choose to do this, we will receive certain profile information about you from your account provider. The profile information we receive may include your name and email address.
+            Pommmo has no registration or login. Sync is optional and off by default. If you turn it on, the app saves one backup file to storage that you control: iCloud (iOS) or a hidden app-data folder in your Google Drive (Android; you sign in with Google and grant access only to that folder). The file contains your focus sessions (tag, duration, start and end time), a record of deleted sessions and your synced settings (tags and their settings, theme, avatar, language, sounds, notification setting and, if you entered one, your first name). The file goes directly between your device and Apple or Google; we do not receive or have access to it or to your Apple or Google account details. Your privacy choices (section 2A) are not synced.
           </p>
           <p>
-            We will use the information we receive only for the purposes that are described in this privacy policy or that are otherwise made clear to you on the relevant Services. Please note that we do not control, and are not responsible for, other uses of your personal information by your third-party account provider. We recommend that you review their privacy policy to understand how they collect, use, and share your personal information, and how you can set your privacy preferences on their sites and apps.
+            Turning Sync off stops future uploads but does not delete the existing backup. To delete it, use your iCloud storage settings (iOS) or Google Drive's Manage apps settings (Android, delete hidden app data). Apple's and Google's privacy policies apply to data stored with them.
+          </p>
+          <p>
+            Pommmo's use of information received from Google APIs adheres to the Google API Services User Data Policy (<a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">https://developers.google.com/terms/api-services-user-data-policy</a>), including the Limited Use requirements.
           </p>
 
           <h2>6. IN-APP PURCHASE INFORMATION</h2>
-          <p><strong>6.1</strong> All payments are processed exclusively by the platform (Apple App Store or Google Play Store). Pommmo does not collect or store your credit card or banking information.</p>
-          <p><strong>6.2</strong> Payment and transaction data (e.g., purchase ID, item purchased, date of purchase) may be received by Pommmo solely to provide, manage, and restore your digital purchases.</p>
-          <p><strong>6.3</strong> To restore purchases on the same or different devices, Pommmo accesses the relevant transaction information from your platform account to verify your entitlements.</p>
-          <p><strong>6.4</strong> Apple and Google act as third-party processors of your payment information. Their use of your data is governed by their respective privacy policies, not Pommmo's.</p>
-          <p><strong>6.5</strong> Purchase-related information is only used to provide access to digital goods, enable purchase restoration, prevent fraud, and comply with applicable laws. Pommmo retains purchase-related information only as long as necessary to fulfill these purposes, or as required by law.</p>
-          <p><strong>6.6</strong> Pommmo does not use purchase information for marketing or advertising purposes.</p>
+          <p><strong>6.1</strong> Pommmo is free to download. You may buy the Legends Avatar Pack, a one-time in-app purchase (not a subscription). All payments are processed exclusively by Apple (App Store) or Google (Google Play). Pommmo does not collect or store your payment card or banking information.</p>
+          <p><strong>6.2</strong> We use RevenueCat, Inc. (United States), a purchase-management service that acts as our processor, to verify purchases with the stores, unlock what you bought and restore it. When the app starts, and when you view, buy or restore the pack, the app sends RevenueCat: (a) a random anonymous App User ID created on your device; (b) purchase data from the store (product, price, date, store receipt or purchase token, entitlement status); and (c) technical data (device type, operating system and app version, locale, and your IP address, from which a country is derived). We do not send RevenueCat your name, email address, first name, focus history, tags or any other app data, and we do not give it an advertising identifier. We do not give RevenueCat anything that identifies you directly.</p>
+          <p><strong>6.3</strong> We and RevenueCat use this information to unlock and restore purchases, prevent fraud, produce aggregated purchase statistics (such as how many packs were sold) and meet tax and accounting obligations. We do not use purchase information for marketing or advertising and we do not sell it.</p>
+          <p><strong>6.4</strong> Apple and Google are independent controllers of your payment and account information; their privacy policies apply (<a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">https://www.apple.com/legal/privacy/</a>, <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>). RevenueCat's practices are described at <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">https://www.revenuecat.com/privacy/</a>.</p>
+          <p><strong>6.5</strong> Your purchase is tied to your Apple Account or Google account, not to a Pommmo account. After a reinstall the app creates a new anonymous ID and Restore Purchases re-links your purchase through the store. Purchases cannot be restored across Apple and Google or onto a different store account.</p>
+          <p><strong>6.6</strong> We keep purchase-related information only as long as needed to provide and restore your purchase and to meet legal obligations. You can ask us to delete the record held by RevenueCat (section 11); if you later restore, a new record is created.</p>
+          <p><strong>6.7</strong> RevenueCat stores data in the United States. Transfers from the EEA, UK and Switzerland rely on Standard Contractual Clauses (and the UK Addendum) in RevenueCat's data processing agreement.</p>
+          <p><strong>6.8</strong> If you have turned on usage data (section 2A), Google Analytics may also record the purchase event (product and price). No payment details are ever sent.</p>
 
           <h2>7. IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?</h2>
           <p>
-            Our servers are located in the United States. If you are accessing our Services from outside, please be aware that your information may be transferred to, stored, and processed by us in our facilities.
+            We do not run servers that store your app data; your focus data stays on your device unless you turn on Sync. Our service providers process information in the United States and other countries: Google (Crashlytics, Analytics, Drive) and Apple on global infrastructure, and RevenueCat in the United States. Where information from the EEA, UK or Switzerland is transferred, we rely on adequacy decisions, the EU-US, UK and Swiss-US Data Privacy Framework (Google LLC is certified) or Standard Contractual Clauses (RevenueCat), so your information stays protected in line with this notice.
           </p>
           <p>
             If you are a resident in the European Economic Area (EEA) or United Kingdom (UK), then these countries may not necessarily have data protection laws or other similar laws as comprehensive as those in your country. However, we will take all necessary measures to protect your personal information in accordance with this privacy notice and applicable law.
@@ -360,13 +452,35 @@ a:hover {
           <p>
             When we have no ongoing legitimate business need to process your personal information, we will either delete or anonymize such information, or, if this is not possible (for example, because your personal information has been stored in backup archives), then we will securely store your personal information and isolate it from any further processing until deletion is possible.
           </p>
+          <p>
+            Specific periods:
+          </p>
+          <ul>
+            <li>On your device: until you delete the data in the app or uninstall it.</li>
+            <li>Your iCloud or Google Drive backup: until you delete it (turning Sync off does not delete it).</li>
+            <li>Crash reports (Firebase Crashlytics): about 90 days, then deleted automatically.</li>
+            <li>Usage data (Google Analytics): 2 months; aggregated statistics that do not identify you may be kept longer.</li>
+            <li>Purchase records (RevenueCat): see section 6.6.</li>
+            <li>Emails to us: only as long as needed to deal with your request.</li>
+          </ul>
+
+          <h2>8A. HOW DO WE KEEP YOUR INFORMATION SAFE?</h2>
+          <p>
+            Your app data is kept in your device's protected app storage. Information that leaves your device (crash reports, usage data, purchase data, backups) is sent over encrypted connections (HTTPS/TLS). We choose providers with recognised security certifications. No system is completely secure; if a breach affects your personal information we will notify you and the authorities as the law requires.
+          </p>
 
           <h2>9. DO WE COLLECT INFORMATION FROM MINORS?</h2>
           <p>
-            We do not knowingly solicit data from or market to children under 16 years of age. By using the Services, you represent that you are at least 16 or that you are the parent or guardian of such a minor and consent to such minor dependent’s use of the Services. If you become aware of any data we may have collected from children under age 16, please contact us at <a href="mailto:hello@kyupid.com">hello@kyupid.com</a>.
+            We do not knowingly solicit data from or market to children under 16 years of age. By using the Services, you represent that you are at least 16 or that you are the parent or guardian of such a minor and consent to such minor dependent’s use of the Services. If you become aware of any data we may have collected from children under age 16, please contact us at <a href="mailto:hello@kyupid.com">hello@kyupid.com</a> and we will delete it.
+          </p>
+          <p>
+            Where an app store tells us a user is under 18 (currently Google Play age signals on Android, where available), Pommmo turns off crash reports and usage data and hides those switches. We use this signal only to provide an age-appropriate experience, keep it on your device, never send it to us or anyone else, and never use it for advertising, marketing, profiling or analytics, as Google Play's terms require. Google Drive sign-in is optional and not needed to use the app.
           </p>
 
           <h2>10. WHAT ARE YOUR PRIVACY RIGHTS?</h2>
+          <p>
+            Depending on where you live (including the EEA, UK, Switzerland, California and other US states) you may have the right to access, correct or delete your personal information, restrict or object to its processing, receive a portable copy, withdraw consent, appeal a refusal, and not be treated differently for using these rights. We do not sell or share personal information for advertising.
+          </p>
           <p>
             If you are located in the EEA or UK and you believe we are unlawfully processing your personal information, you also have the right to complain to your local data protection supervisory authority. You can find their contact details here: <a href="https://ec.europa.eu/justice/data-protection/bodies/authorities/index_en.htm" target="_blank" rel="noopener noreferrer">https://ec.europa.eu/justice/data-protection/bodies/authorities/index_en.htm</a>.
           </p>
@@ -374,7 +488,7 @@ a:hover {
             If you are located in Switzerland, the contact details for the data protection authorities are available here: <a href="https://www.edoeb.admin.ch/edoeb/en/home.html" target="_blank" rel="noopener noreferrer">https://www.edoeb.admin.ch/edoeb/en/home.html</a>.
           </p>
           <p>
-            <strong>Withdrawing your consent:</strong> If we are relying on your consent to process your personal information, which may be express and/or implied consent depending on the applicable law, you have the right to withdraw your consent at any time. You can withdraw your consent at any time by contacting us through <a href="mailto:hello@kyupid.com">hello@kyupid.com</a>.
+            <strong>Withdrawing your consent:</strong> If we are relying on your consent to process your personal information, which may be express and/or implied consent depending on the applicable law, you have the right to withdraw your consent at any time. You can withdraw consent at any time by turning off the switch in Settings &gt; Privacy, turning Sync off, or contacting us at <a href="mailto:hello@kyupid.com">hello@kyupid.com</a>.
           </p>
           <p>
             However, please note that this will not affect the lawfulness of the processing before its withdrawal, nor when applicable law allows, will it affect the processing of your personal information conducted in reliance on lawful processing grounds other than consent.
@@ -382,7 +496,10 @@ a:hover {
 
           <h2>11. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?</h2>
           <p>
-            Based on the applicable laws of your country, you may have the right to request access to the personal information we collect from you, change that information, or delete it. To request to review or update your personal information, please submit a request by emailing us through <a href="mailto:hello@kyupid.com">hello@kyupid.com</a>. You can delete your personal information by going to the Account section.
+            Most of your data is on your device, so you control it directly: edit or delete sessions, tags and settings in the app, and uninstall to remove all local data. You can turn crash reports, usage data and Sync off at any time, and delete any cloud backup in iCloud or Google Drive (section 5).
+          </p>
+          <p>
+            To make a request about information we or our providers hold (for example purchase records), email <a href="mailto:hello@kyupid.com">hello@kyupid.com</a>. For purchase data, include your Apple or Google order number or receipt so we can find it. We may ask you to verify your identity. We respond within one month (or 45 days where US state law applies), extendable where the law allows. We will delete the record held by RevenueCat; for Apple and Google data, use their privacy tools. Crash and usage data are not linked to your identity, so we normally cannot locate them for one person; turning the switch off stops collection and the data expires automatically (section 8).
           </p>
 
           <h2>12. CONTROLS FOR DO-NOT-TRACK FEATURES</h2>
@@ -395,17 +512,20 @@ a:hover {
             California Civil Code Section 1798.83, also known as the "Shine The Light" law, permits our users who are California residents to request and obtain from us, once a year and free of charge, information about categories of personal information (if any) we disclosed to third parties for direct marketing purposes and the names and addresses of all third parties with which we shared personal information in the immediately preceding calendar year. If you are a California resident and would like to make such a request, please submit your request in writing to us using the contact information provided below.
           </p>
           <p>
-            If you are under 18 years of age, reside in California, and have a registered account with Services, you have the right to request removal of unwanted data that you publicly post on the Services. To request removal of such data, please contact us using the contact information provided below and include the email address associated with your account and a statement that you reside in California. We will make sure the data is not publicly displayed on the Services, but please be aware that the data may not be completely or comprehensively removed from all our systems (e.g., backups, etc.).
+            <strong>Notice at collection.</strong> In the last 12 months we and our service providers collected these categories: identifiers (random app-user and installation IDs, IP address); commercial information (purchase records); internet or app activity (usage data, only if you opt in); approximate geolocation (derived from IP address); device information (model, operating system, app version, language); and, if you contact us, your email address and message. We collect them from your device and our service providers for the purposes in section 2 and keep them as described in section 8. We do not sell or share personal information (as defined by California law), we do not collect sensitive personal information, and we have no actual knowledge of selling or sharing the personal information of anyone under 16. You may ask us to tell you what we hold, to correct it or to delete it (section 11), including through an authorised agent, and we will not discriminate against you for doing so.
           </p>
 
           <h2>14. DO WE MAKE UPDATES TO THIS NOTICE?</h2>
           <p>
-            We may update this privacy notice from time to time. The updated version will be indicated by an updated “Revised” date and the updated version will be effective as soon as it is accessible. If we make material changes to this privacy notice, we may notify you either by prominently posting a notice of such changes or by directly sending you a notification. We encourage you to review this privacy notice frequently to be informed of how we are protecting your information.
+            We may update this privacy notice from time to time. The updated version will be indicated by an updated “Last updated” date and the updated version will be effective as soon as it is accessible. If we make material changes to this privacy notice, we may notify you either by prominently posting a notice of such changes or by directly sending you a notification. We encourage you to review this privacy notice frequently to be informed of how we are protecting your information.
+          </p>
+          <p>
+            If we make material changes, such as collecting new kinds of data, we will tell you in the app and, where required, ask for your consent again before the change applies.
           </p>
 
           <h2>15. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?</h2>
           <p>
-            If you have questions or comments about this notice, you can email us at <a href="mailto:hello@kyupid.com">hello@kyupid.com</a>.
+            Pommmo is published by Rahul Ramakrishna. If you have questions or comments about this notice, you can email us at <a href="mailto:hello@kyupid.com">hello@kyupid.com</a>.
           </p>
       </div>
     </div>
